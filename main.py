@@ -64,3 +64,4 @@ for c in np.unique (category):
   regions, idx = np.unique(region, return_inverse=True)
 region_total = np.bincount(idx, weights=sales)
 print("q28:", regions[np.argmax(region_total)], region_total.max())
+
