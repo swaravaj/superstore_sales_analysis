@@ -53,3 +53,23 @@ print(marks)
 
 print("\nORDERS:")
 print(orders)
+
+pd.DataFrame([10,20,30,40],columns=['score'])
+
+pd.DataFrame([['Tom',20],['Nina',22],['Ali',21]], columns=['name','age']) 
+
+pd.DataFrame([('pen',10),('book',120),('bag',700)], columns=['product','price'], index=['p1','p2','p3'])
+
+names=['A','B','C']
+marks_list=[88,92,79]
+pd.DataFrame(list(zip(names,marks_list)), columns=['names','marks'])
+
+pd.DataFrame([{'a':1,'b':2},{'a':3}])
+
+pd.DataFrame({'name':['A','B','C'],'marks':[80,90,70]})
+
+pd.DataFrame({'name':['A','B','C'],'marks':[80,90,70]}, index = ['s1','s2','s3'])
+
+pd.DataFrame({'x':pd.Series([1,2],index=['a','b']), 'y':pd.Series([3,4], index=['b','c'])}) 
+
+pd.DataFrame.from_dict({'r1':[1,2],'r2':[3,4]}, orient='index', columns=['A','B'])
