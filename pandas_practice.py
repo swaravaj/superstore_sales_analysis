@@ -73,3 +73,22 @@ pd.DataFrame({'name':['A','B','C'],'marks':[80,90,70]}, index = ['s1','s2','s3']
 pd.DataFrame({'x':pd.Series([1,2],index=['a','b']), 'y':pd.Series([3,4], index=['b','c'])}) 
 
 pd.DataFrame.from_dict({'r1':[1,2],'r2':[3,4]}, orient='index', columns=['A','B'])
+
+emp.head(2)
+
+emp.tail(3)
+
+emp.describe()
+
+retail_df = pd.read_csv("Sample_ Superstore.csv")
+
+retail_df.head(3)
+
+retail_df.columns
+
+retail_df.shape
+
+retail_df['Category'].unique()
+
+retail_df['Category'].nunique()
+
