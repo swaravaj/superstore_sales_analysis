@@ -97,3 +97,7 @@ pd.merge(emp,dept, on='dept_id', how='inner')
 pd.merge(emp, dept, on='dept_id', how='left')
 
 pd.merge(emp, dept, on='dept_id', how='right') 
+
+m = pd.merge(emp , dept, on = 'dept_id', how='left', indicator = True)
+m[m['_merge']=='left_only']
+
