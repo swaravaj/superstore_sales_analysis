@@ -93,3 +93,5 @@ retail_df['Category'].unique()
 retail_df['Category'].nunique()
 
 pd.merge(emp,dept, on='dept_id', how='inner') 
+
+pd.merge(emp, dept, on='dept_id', how='left')
