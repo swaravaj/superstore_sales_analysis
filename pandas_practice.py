@@ -101,13 +101,3 @@ pd.merge(emp, dept, on='dept_id', how='right')
 m = pd.merge(emp , dept, on = 'dept_id', how='left', indicator = True)
 m[m['_merge']=='left_only']
 
-emp
-
-emp.to_clipboard()
-
-#saving the file 
-emp.to_excel("Employee_Table.xlsx",index=False) #index=false index will not appear
-
-e=emp.set_index('name')
-
-e.loc['Meena']
