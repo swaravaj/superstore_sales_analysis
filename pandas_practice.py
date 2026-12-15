@@ -103,4 +103,3 @@ m[m['_merge']=='left_only']
 
 marks['science'].fillna(marks['science'].mean())
 
-pd.concat([emp[['name']], emp[['salary']]], axis=1)
