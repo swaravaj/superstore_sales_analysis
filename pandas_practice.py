@@ -103,3 +103,7 @@ m[m['_merge']=='left_only']
 
 marks['science'].fillna(marks['science'].mean())
 
+
+retail_df['Category'].unique()
+
+retail_df['Category'].nunique()
