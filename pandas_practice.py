@@ -111,3 +111,11 @@ retail_df['Category'].nunique()
 pd.DataFrame({'name':['A','B','C'],'marks':[80,90,70]}, index = ['s1','s2','s3'])
 
 pd.DataFrame({'x':pd.Series([1,2],index=['a','b']), 'y':pd.Series([3,4], index=['b','c'])}) 
+
+pd.merge(emp,dept, on='dept_id', how='inner') 
+
+pd.merge(emp, dept, on='dept_id', how='left')
+
+pd.merge(emp, dept, on='dept_id', how='right') 
+
+m = pd.merge(emp , dept, on = 'dept_id', how='left', indicator = True)
