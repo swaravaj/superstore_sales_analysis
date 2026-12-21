@@ -119,3 +119,9 @@ pd.merge(emp, dept, on='dept_id', how='left')
 pd.merge(emp, dept, on='dept_id', how='right') 
 
 m = pd.merge(emp , dept, on = 'dept_id', how='left', indicator = True)
+
+emp.head(2)
+
+emp.tail(3)
+
+emp.describe()
