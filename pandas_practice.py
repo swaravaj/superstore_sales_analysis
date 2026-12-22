@@ -125,3 +125,6 @@ emp.head(2)
 emp.tail(3)
 
 emp.describe()
+
+print("\nDEPARTMENTS:")
+print(dept)
