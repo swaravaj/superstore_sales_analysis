@@ -128,3 +128,9 @@ emp.describe()
 
 print("\nDEPARTMENTS:")
 print(dept)
+
+retail_df.head(3)
+
+retail_df.columns
+
+retail_df.shape
