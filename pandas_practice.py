@@ -134,3 +134,6 @@ retail_df.head(3)
 retail_df.columns
 
 retail_df.shape
+
+
+m = pd.merge(emp , dept, on = 'dept_id', how='left', indicator = True)
