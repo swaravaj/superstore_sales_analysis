@@ -137,3 +137,10 @@ retail_df.shape
 
 
 m = pd.merge(emp , dept, on = 'dept_id', how='left', indicator = True)
+
+pd.DataFrame({'x':pd.Series([1,2],index=['a','b']), 'y':pd.Series([3,4], index=['b','c'])}) 
+
+pd.merge(emp,dept, on='dept_id', how='inner') 
+
+pd.merge(emp, dept, on='dept_id', how='left')
+
